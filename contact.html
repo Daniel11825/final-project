@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Abby's Accounting & Bookkeeping</title>
+    <meta name="description" content="Get in touch with Abby's Accounting for personalized accounting services. Schedule your free consultation today.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <div class="me-2" style="width: 40px; height: 40px;">
+                    <svg viewBox="0 0 40 40" fill="currentColor" class="w-100 h-100">
+                        <path d="M20 5C15 5 11 9 11 14C11 19 15 23 20 23C22 23 24 22 25.5 20.5C24 21.5 22 22 20 22C16 22 13 19 13 15C13 11 16 8 20 8C22 8 24 9 25.5 10.5C24 9 22 8 20 8C25 8 29 12 29 17C29 22 25 26 20 26C15 26 11 22 11 17H9C9 23 14 28 20 28C26 28 31 23 31 17C31 11 26 6 20 6V5Z" />
+                    </svg>
+                </div>
+                <span class="fw-bold">Abby's Accounting</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tax-tips.html">Tax Tips</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-bold mb-4 font-serif">Get In Touch</h1>
+                    <p class="lead mb-4">
+                        Ready to experience personalized accounting services? We'd love to hear from you. 
+                        Schedule your free consultation today and discover how we can help your business thrive.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-5">
+                            <h2 class="fw-bold text-primary-custom font-serif mb-4">Schedule Your Free Consultation</h2>
+                            <p class="text-muted mb-4">
+                                Fill out the form below and we'll get back to you within 24 hours to schedule your 
+                                complimentary 15-minute consultation.
+                            </p>
+
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="firstName" class="form-label">First Name *</label>
+                                        <input type="text" class="form-control" id="firstName" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="lastName" class="form-label">Last Name *</label>
+                                        <input type="text" class="form-control" id="lastName" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label">Email Address *</label>
+                                        <input type="email" class="form-control" id="email" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="tel" class="form-control" id="phone">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="businessName" class="form-label">Business Name</label>
+                                        <input type="text" class="form-control" id="businessName">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="businessType" class="form-label">Business Type</label>
+                                        <select class="form-select" id="businessType">
+                                            <option value="">Select business type</option>
+                                            <option value="sole-trader">Sole Trader</option>
+                                            <option value="partnership">Partnership</option>
+                                            <option value="company">Company</option>
+                                            <option value="trust">Trust</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="employees" class="form-label">Number of Employees</label>
+                                        <select class="form-select" id="employees">
+                                            <option value="">Select range</option>
+                                            <option value="0">Just me</option>
+                                            <option value="1-5">1-5 employees</option>
+                                            <option value="6-20">6-20 employees</option>
+                                            <option value="21-50">21-50 employees</option>
+                                            <option value="50+">50+ employees</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="services" class="form-label">Services Interested In</label>
+                                        <div class="row g-2">
+                                            <div class="col-md-6">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="bookkeeping">
+                                                    <label class="form-check-label" for="bookkeeping">Bookkeeping</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="gst-bas">
+                                                    <label class="form-check-label" for="gst-bas">GST & BAS Lodgements</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="payroll">
+                                                    <label class="form-check-label" for="payroll">Payroll Services</label>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="tax-returns">
+                                                    <label class="form-check-label" for="tax-returns">Tax Returns</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="consulting">
+                                                    <label class="form-check-label" for="consulting">Financial Consulting</label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" id="business-setup">
+                                                    <label class="form-check-label" for="business-setup">Business Setup</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label">Tell us about your needs</label>
+                                        <textarea class="form-control" id="message" rows="4" placeholder="Please describe your current situation and what you're looking for help with..."></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="preferredContact" class="form-label">Preferred Contact Method</label>
+                                        <div class="row g-2">
+                                            <div class="col-md-4">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio" name="contactMethod" id="email-contact" value="email" checked>
+                                                    <label class="form-check-label" for="email-contact">Email</label>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio" name="contactMethod" id="phone-contact" value="phone">
+                                                    <label class="form-check-label" for="phone-contact">Phone</label>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="radio" name="contactMethod" id="either-contact" value="either">
+                                                    <label class="form-check-label" for="either-contact">Either</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="privacy" required>
+                                            <label class="form-check-label" for="privacy">
+                                                I agree to the <a href="privacy.html" class="text-decoration-none">Privacy Policy</a> and consent to being contacted about accounting services. *
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary-custom btn-lg">
+                                            Schedule Free Consultation
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <!-- Contact Information -->
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body p-4">
+                            <h4 class="fw-bold text-primary-custom mb-4">Contact Information</h4>
+                            
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="text-accent me-3 mt-1">
+                                    <i class="bi bi-envelope" style="font-size: 1.25rem;"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Email</h6>
+                                    <a href="mailto:info@abbysaccounting.com" class="text-decoration-none">
+                                        info@abbysaccounting.com
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="text-accent me-3 mt-1">
+                                    <i class="bi bi-phone" style="font-size: 1.25rem;"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Phone</h6>
+                                    <a href="tel:+15551234567" class="text-decoration-none">
+                                        (555) 123-4567
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="text-accent me-3 mt-1">
+                                    <i class="bi bi-clock" style="font-size: 1.25rem;"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Business Hours</h6>
+                                    <p class="mb-0 small">
+                                        Monday - Friday: 9:00 AM - 5:00 PM<br>
+                                        Saturday: 9:00 AM - 1:00 PM<br>
+                                        Sunday: Closed
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-start">
+                                <div class="text-accent me-3 mt-1">
+                                    <i class="bi bi-geo-alt" style="font-size: 1.25rem;"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Service Area</h6>
+                                    <p class="mb-0 small">
+                                        Serving clients across Australia<br>
+                                        Remote consultations available
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Why Choose Us -->
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h4 class="fw-bold text-primary-custom mb-4">Why Choose Us?</h4>
+                            
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="text-accent me-3 mt-1">
+                                    <i class="bi bi-shield-check"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Confidentiality</h6>
+                                    <p class="mb-0 small">Your financial information is completely secure with us.</p>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="text-accent me-3 mt-1">
+                                    <i class="bi bi-award"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Professional Expertise</h6>
+                                    <p class="mb-0 small">Qualified accountants with years of experience.</p>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-start">
+                                <div class="text-accent me-3 mt-1">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Personal Touch</h6>
+                                    <p class="mb-0 small">Warm, personalized service tailored to your needs.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-custom">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">Abby's Accounting & Bookkeeping</h5>
+                    <p class="mb-3">Personalized accounting services with confidentiality, confidence, and warmth.</p>
+                    <div class="d-flex gap-3">
+                        <a href="mailto:info@abbysaccounting.com" class="text-white text-decoration-none">
+                            <i class="bi bi-envelope"></i> info@abbysaccounting.com
+                        </a>
+                    </div>
+                    <div class="mt-2">
+                        <a href="tel:+15551234567" class="text-white text-decoration-none">
+                            <i class="bi bi-phone"></i> (555) 123-4567
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
+                        <li><a href="services.html" class="text-white text-decoration-none">Services</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li>Bookkeeping</li>
+                        <li>GST & BAS Lodgements</li>
+                        <li>Payroll Services</li>
+                        <li>Tax Returns</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 mb-4">
+                    <h6 class="fw-bold mb-3">Professional Credentials</h6>
+                    <p class="small mb-1">Tax Agent Registration: 12345678</p>
+                    <p class="small mb-1">BAS Agent Registration: 87654321</p>
+                    <p class="small mb-1">Chartered Accountant Member: CA123456</p>
+                </div>
+            </div>
+
+            <hr class="my-4" style="border-color: rgba(255,255,255,0.2);">
+
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Abby's Accounting & Bookkeeping. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="privacy.html" class="text-white text-decoration-none me-3">Privacy Policy</a>
+                    <a href="terms.html" class="text-white text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
